@@ -3,7 +3,7 @@
 🎓 CS @ University of Pennsylvania (MCIT) | Finance background  
 💡 Bridging **technology & business**: from coding full-stack apps to designing product strategy  
 🚀 Exploring **AI × Productivity tools**, **developer efficiency**, and **healthcare tech**  
-🎯 Actively preparing for **Solution Engineer roles (2026 full-time)**  
+🎯 Actively preparing for **AI Product Manager/Solution Engineer roles (2026 full-time)**  
 
 ---
 
